@@ -1,0 +1,154 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.todo-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.todo-card {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 70%;
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+button {
+  padding: 13px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+  margin: 5px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+
+/* Add Button */
+
+button:first-of-type {
+  background: #667eea;
+  color: white;
+}
+
+/* Delete All Button */
+
+ul {
+  list-style: none;
+  margin-top: 25px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #f5f6ff;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  color: #333;
+  font-size: 16px;
+  border: 1px solid #e5e7f5;
+  transition: 0.3s;
+}
+
+li:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Edit Button */
+
+li button:first-of-type {
+  background: #f39c12;
+  color: white;
+}
+
+/* Delete Button */
+
+li button:last-of-type {
+  background: #e74c3c;
+  color: white;
+}
+
+/* Delete All */
+
+button:nth-of-type(2) {
+  background: #e74c3c;
+  color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .todo-card {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  li button {
+    margin: 5px 3px;
+  }
+}
+
